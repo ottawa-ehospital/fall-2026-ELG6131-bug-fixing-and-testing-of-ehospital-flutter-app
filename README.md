@@ -1,2 +1,2 @@
-# fall-2026-ELG6131-trusted-evidence-collection-for-Medical-Chatbots
+# bug-fixing-and-testing-of-ehospital-flutter-app
 Xixian Yang
